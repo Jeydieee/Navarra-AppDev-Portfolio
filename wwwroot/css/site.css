@@ -1,0 +1,120 @@
+/* IMPORT GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --bg-dark: #0f0f0f; /* Deep Black Background */
+    --bg-card: #161616; /* Slightly lighter for cards */
+    --neon-green: #ccf381; /* The specific lime green from your image */
+    --text-white: #ffffff;
+    --text-gray: #a1a1a1;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR STYLES */
+.navbar {
+    background-color: transparent !important; /* See-through navbar */
+    padding-top: 20px;
+}
+
+.navbar-brand {
+    color: var(--text-white) !important;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    color: var(--text-gray) !important;
+    font-weight: 500;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+    .nav-link:hover, .nav-link.active {
+        color: var(--neon-green) !important; /* Green on hover */
+    }
+
+/* BUTTONS */
+.btn-neon {
+    background-color: var(--neon-green);
+    color: #000; /* Black text on green button */
+    font-weight: 600;
+    border-radius: 50px; /* Fully rounded pill shape */
+    padding: 10px 30px;
+    border: none;
+    transition: transform 0.2s;
+}
+
+    .btn-neon:hover {
+        transform: scale(1.05);
+        background-color: #bbe36e;
+        color: #000;
+    }
+
+/* HERO IMAGE STYLING */
+.hero-image-container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Green glow behind the person */
+.hero-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(204,243,129,0.2) 0%, rgba(0,0,0,0) 70%);
+    z-index: -1;
+}
+
+/* CARDS (Services/Projects) */
+.card-dark {
+    background-color: var(--bg-card);
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding: 30px;
+    transition: border-color 0.3s;
+}
+
+    .card-dark:hover {
+        border-color: var(--neon-green);
+    }
+
+.icon-box {
+    color: var(--neon-green);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+/* STATS ROW */
+.stat-box h3 {
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 0;
+}
+
+.stat-box p {
+    color: var(--text-gray);
+    font-size: 0.9rem;
+}
+
+/* INPUT FORMS */
+.form-control {
+    background-color: var(--bg-card);
+    border: 1px solid #333;
+    color: white;
+    border-radius: 10px;
+}
+
+    .form-control:focus {
+        background-color: var(--bg-card);
+        color: white;
+        border-color: var(--neon-green);
+        box-shadow: none;
+    }

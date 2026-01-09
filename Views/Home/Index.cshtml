@@ -1,0 +1,133 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<section id="hero" class="d-flex align-items-center" style="min-height: 100vh; padding-top: 80px;">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-md-5 text-center order-md-1 order-2">
+                <div class="hero-image-container" style="margin-top: -100px;">
+                    <div class="hero-glow"></div>
+                    <img src="~/images/profile.png" alt="Profile" class="img-fluid" style="max-width: 80%;">
+                </div>
+            </div>
+
+            <div class="col-md-7 order-md-2 order-1 text-center text-md-start mb-5 mb-md-0">
+                <h5 style="color: var(--neon-green); letter-spacing: 2px;">HELLO I'M JD</h5>
+                <h1 class="display-3 fw-bold my-3">CS Student & <br> Developer</h1>
+                <p class="text-muted lead mb-4">
+                    Computer Science student | Aspiring Software Developer
+                </p>
+                <div class="d-flex gap-3 justify-content-center justify-content-md-start">
+                    <a href="#about" class="btn btn-neon">About Me</a>
+                    <a href="#project" class="btn btn-outline-light rounded-pill px-4 py-2">My Work</a>
+                </div>
+
+                <div class="row mt-5 pt-4 border-top border-secondary">
+                    <div class="col-4 stat-box">
+                        <h3>3+</h3>
+                        <p>Years Studying</p>
+                    </div>
+                    <div class="col-4 stat-box">
+                        <h3>10+</h3>
+                        <p>Projects Done</p>
+                    </div>
+                    <div class="col-4 stat-box">
+                        <h3>100%</h3>
+                        <p>Dedication</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="py-5">
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col-12 text-center">
+                <h6 style="color: var(--neon-green);">MY SKILLS</h6>
+                <h2 class="fw-bold">What I Do</h2>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card-dark h-100">
+                    <div class="icon-box"><i class="bi bi-code-slash"></i></div>
+                    <h4>Web Development</h4>
+                    <p class="text-muted small">Building responsive websites using HTML, CSS, and ASP.NET Core MVC.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-dark h-100">
+                    <div class="icon-box"><i class="bi bi-terminal"></i></div>
+                    <h4>C# Programming</h4>
+                    <p class="text-muted small">Developing console applications and backend logic with clean code.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-dark h-100">
+                    <div class="icon-box"><i class="bi bi-palette"></i></div>
+                    <h4>UI Design</h4>
+                    <p class="text-muted small">Creating modern, dark-themed user interfaces that look professional.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="project" class="py-5">
+    <div class="container">
+        <div class="card-dark p-5 position-relative overflow-hidden">
+            <div class="row align-items-center">
+                <div class="col-md-6 z-1">
+                    <h6 style="color: var(--neon-green);">FEATURED PROJECT</h6>
+                    <h2 class="fw-bold mb-3">My Simple ATM</h2>
+                    <p class="text-muted mb-4">
+                        A complete banking simulation console application created in C#.
+                        It features secure PIN authentication, balance checking, and withdrawal logic.
+                    </p>
+                    <ul class="list-unstyled text-muted mb-4">
+                        <li><i class="bi bi-check-circle-fill me-2" style="color: var(--neon-green);"></i>Secure Login</li>
+                        <li><i class="bi bi-check-circle-fill me-2" style="color: var(--neon-green);"></i>Transaction History</li>
+                        <li><i class="bi bi-check-circle-fill me-2" style="color: var(--neon-green);"></i>Error Handling</li>
+                    </ul>
+                    <button class="btn btn-neon">View Code</button>
+                </div>
+                <div class="col-md-6 text-center z-1 mt-4 mt-md-0">
+                    <i class="bi bi-credit-card-2-front" style="font-size: 10rem; color: #333;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="py-5 mb-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8 text-center mb-4">
+                <h2 class="fw-bold">Let's Work Together</h2>
+                <p class="text-muted">Have a project in mind?</p>
+            </div>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <form>
+                    <div class="mb-3">
+                        <input type="text" class="form-control p-3" placeholder="Your Name">
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" class="form-control p-3" placeholder="Your Email">
+                    </div>
+                    <div class="mb-3">
+                        <textarea class="form-control p-3" rows="4" placeholder="Message"></textarea>
+                    </div>
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-neon">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
